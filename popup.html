@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<title>Meta Lens</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <div class="brand"><b aria-hidden="true">&lt;/&gt;</b><strong>Meta Lens</strong></div>
+  <button id="refresh">↻ Odśwież</button>
+</header>
+<div id="site">Odczytuję dane…</div>
+<main hidden>
+  <nav aria-label="Sekcje raportu">
+    <button aria-pressed="true">Przegląd</button>
+    <button aria-pressed="false">Nagłówki</button>
+    <button aria-pressed="false">Meta tagi</button>
+  </nav>
+  <div id="panel" tabindex="0"></div>
+  <footer>
+    <button id="copy">Kopiuj raport</button>
+    <button id="download">↓ Pobierz JSON</button>
+  </footer>
+</main>
+<div role="status" id="status"></div>
+<script src="popup.js"></script>
+</html>

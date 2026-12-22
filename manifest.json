@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Meta Lens – inspektor SEO",
+  "description": "Sprawdź metadane, nagłówki i tagi społecznościowe aktywnej strony. Skopiuj raport lub pobierz JSON.",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Sprawdź SEO strony",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+S" }
+    }
+  }
+}
